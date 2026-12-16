@@ -41,6 +41,6 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "outDir": "dist"
-  }
+  },
   "include": ["app.ts"]
 }
