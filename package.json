@@ -8,7 +8,7 @@
     "start": "node dist/app.js",
     "db:init": "tsx app.ts --init-db",
     "admin:create": "tsx app.ts --create-admin"
-  }
+  },
   "dependencies": {
     "argon2": "^0.41.1",
     "cookie-parser": "^1.4.7",
