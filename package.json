@@ -40,6 +40,7 @@
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
+    "checkJs":false
     "outDir": "dist"
   },
   "include": ["app.ts"]
